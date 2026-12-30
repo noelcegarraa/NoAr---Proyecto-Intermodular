@@ -1,0 +1,21 @@
+# Configuración con contraseñas: nunca se sube. La plantilla .env.example sí.
+.env
+.env.*
+!.env.example
+
+# Dependencias: se reinstalan con Composer y npm
+vendor/
+node_modules/
+
+# Archivos generados
+frontend/dist/
+*.log
+
+# Copias de la base de datos: pueden contener datos personales
+*.sql
+
+# Sistema y editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
